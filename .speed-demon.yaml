@@ -1,0 +1,4 @@
+ai_agent: [claude-code]
+windshield:
+  text: "7:16"
+  font: stencil
